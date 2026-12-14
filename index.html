@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokédex</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Pixelify+Sans:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <span class="lente"></span>
+    <h1>Pokédex</h1>
+    <form id="formBusca">
+      <input id="campoBusca" placeholder="Nome ou número (ex: pikachu, 025)" aria-label="Nome ou número do Pokémon" required autocomplete="off">
+      <ul id="sugestoes" hidden></ul>
+      <button type="submit">Buscar</button>
+    </form>
+  </header>
+
+  <main>
+    <p id="mensagem" role="status"></p>
+    <section id="detalhes" hidden></section>
+    <section id="lista"></section>
+    <button id="btnMais">Carregar mais</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
